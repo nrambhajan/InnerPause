@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "InnerPause",
+    "slug": "innerpause",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "backgroundColor": "#3D4F5F",
+      "resizeMode": "contain"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.innerpause.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#3D4F5F"
+      },
+      "package": "com.innerpause.app"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "your-project-id"
+      }
+    }
+  }
+}
